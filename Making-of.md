@@ -24,12 +24,12 @@ Aerial view of a rainforest - user input for personal carbon footprint (day/week
 </p>
 
 - Islands: Three options of views of Island: pre-carbon footprint; post-carbon stomping; ideal/realistic carbon-treading. Inspiration:
-<p align="center">
+
   <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image2.jpg" width="200" height="200"/>
   <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image7.jpg" width="200" height="200"/>
   <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image12.jpg" width="200" height="200"/>
   <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image15.png" width="200" height="200"/>
-</p>
+
 
 - Trees: low-poly trees to keep rendering cost low:
 <p align="center">
