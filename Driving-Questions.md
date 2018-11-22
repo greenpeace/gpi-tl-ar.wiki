@@ -4,7 +4,9 @@ The innovative aspect of the whole idea is the connection of augmented reality d
 ## What are we demoing (the tech)?
 This project relies on the usage of a so called marker:
 
-<img src="https://github.com/greenpeace/tl-ar/blob/master/assets/gp.png" width="200" height="200">
+<p align="center">
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/gp.png" width="200" height="200">
+</p>
 
 For that to work the user navigates to the hosting website via a QR code, and is then confronted with a questionnaire to determine the environmental impact. Following that, the devices camera should be pointed towards the marker, and the animation of an environment resembling the impact starts. Of course the user is able to share their impact via twitter and facebook. Note here, that no distinct app is needed, because the software runs natively in any modern mobile browser.
 
