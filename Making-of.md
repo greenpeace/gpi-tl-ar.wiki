@@ -51,7 +51,39 @@ We decided on Option 1, since there already existed a project/app similar to Opt
 
 ## Plan for first iteration
 <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image10.jpg" width="800" height="800"/>
-<img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image20.jpg" width="800" height="800"/>
+<img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/rotated.jpg" width="800" height="600"/>
 
+## Meetings
+### 24.10.18
+<p align="center">
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image16.jpg" width="600" height="600"/>
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image3.jpg" width="300" height="300"/>
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image9.jpg" width="300" height="300"/>
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image1.jpg" width="300" height="300"/>
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image8.jpg" width="300" height="300"/>
+</p>
 
+### 25.10.18
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image21.jpg" width="800" height="600"/>
 
+### 26.10.18
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image19.jpg" width="600" height="800"/>
+
+### 29.10.18
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image14.png" width="800" height="600"/>
+
+### 05.11.18
+  <img src="https://github.com/greenpeace/tl-ar/blob/master/assets/wiki/image5.jpg" width="600" height="800"/>
+
+## Development
+### Nice to have modeling:
+- Define workflow for exporting model with ambient occlusion to obj, mtl, texture map. [done]
+- Flowing and animated water from one island to another
+- Oil spill animation
+
+### Programming:
+- Dynamically: 
+  - Add trees to grassland [done]
+  - Add oil to main island [became a coal mine]
+  - Add plastic to water [water colour changable]
+- Button to take picture of canvas and add it to a tweet/fb post [done]
